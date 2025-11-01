@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#06080f"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grad)"/>
+  <g opacity="0.25" fill="none" stroke="white">
+    <path d="M0 80 H1200"/>
+    <path d="M0 160 H1200"/>
+    <path d="M0 240 H1200"/>
+    <path d="M0 320 H1200"/>
+    <path d="M0 400 H1200"/>
+    <path d="M0 480 H1200"/>
+    <path d="M0 560 H1200"/>
+  </g>
+  <text x="80" y="260" font-family="Inter, ui-sans-serif, system-ui" font-size="64" fill="url(#text)">World-Class Frontend Developer</text>
+  <text x="80" y="340" font-family="Inter, ui-sans-serif, system-ui" font-size="32" fill="#cbd5e1">React ? Next.js ? Tailwind ? Framer Motion</text>
+  <text x="80" y="400" font-family="Inter, ui-sans-serif, system-ui" font-size="28" fill="#94a3b8">Node.js ? Express ? MongoDB ? Go ? WordPress</text>
+</svg>
